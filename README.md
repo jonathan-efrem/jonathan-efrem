@@ -2,7 +2,7 @@
 
 **Cybersecurity Student | IT & Systems | Security Operations**
 
-Third-year Cybersecurity student at Sheridan College with practical experience in telecommunications, technical troubleshooting, system administration and cybersecurity.
+Cybersecurity student at Sheridan College with practical experience in telecommunications, technical troubleshooting, system administration and cybersecurity.
 
 Currently seeking internship and co-op opportunities in IT and cybersecurity.
 
